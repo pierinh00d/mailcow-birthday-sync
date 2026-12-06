@@ -1,4 +1,4 @@
-# 🎂 mailcow-birthday-sync
+# mailcow-birthday-sync
 
 Automatically syncs **birthdays stored in contacts** (CardDAV) of every [Mailcow](https://mailcow.email/) mailbox into a dedicated **"Compleanni"** (Birthdays) calendar (CalDAV) inside **SOGo**, for each user.
 

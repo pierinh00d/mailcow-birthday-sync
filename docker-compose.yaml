@@ -1,0 +1,21 @@
+services:
+  birthday-sync:
+    image: pierinhood/mailcow-birthday-sync:latest
+    container_name: mailcow-birthday-sync
+    restart: unless-stopped
+    pull_policy: always
+    init: true
+    env_file: .env
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "python", "/app/birthday_sync.py", "--healthcheck"]
+      interval: 5m
+      timeout: 10s
+      start_period: 2m
+      retries: 2

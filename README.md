@@ -178,7 +178,3 @@ For more detailed output set `LOG_LEVEL=DEBUG`.
 ├── docker-compose.yaml   # hardened deployment
 └── .env                  # configuration (don't commit secrets)
 ```
-
-## License
-
-Add the project license here (e.g. MIT).
